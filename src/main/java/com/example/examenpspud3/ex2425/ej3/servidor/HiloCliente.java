@@ -79,8 +79,6 @@ public class HiloCliente extends Thread {
                 oos.writeObject(encontrado);
                 oos.flush();
 
-                registrarConsulta(idBuscado, !encontrado.getNombre()
-                                .equals("No encontrado"));
             }
 
             socket.close();
@@ -108,35 +106,5 @@ public class HiloCliente extends Thread {
         );
     }
 
-    private synchronized void registrarConsulta(
-            int pokemon,
-            boolean exito) {
 
-        try (BufferedWriter bw =
-                     new BufferedWriter(
-                             new FileWriter(
-                                     "historial_consultas.txt",
-                                     true))) {
-
-            String fecha =
-                    LocalDateTime.now()
-                            .format(
-                                    DateTimeFormatter.ofPattern(
-                                            "dd/MM/yyyy HH:mm:ss"));
-
-            bw.write("[" + fecha + "] - Operario "
-                    + idSesion
-                    + " - Pokemon "
-                    + pokemon
-                    + " - "
-                    + (exito ? "Éxito"
-                    : "No encontrado"));
-
-            bw.newLine();
-
-        } catch (IOException e) {
-            System.out.println(
-                    "Error escribiendo historial");
-        }
-    }
 }
