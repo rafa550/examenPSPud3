@@ -1,0 +1,7 @@
+[17/06/2026 19:49:24] - Operario 1 - Producto 2001 - No encontrado
+[17/06/2026 19:49:30] - Operario 1 - Producto 1002 - No encontrado
+[17/06/2026 19:49:33] - Operario 1 - Producto 1000 - No encontrado
+[17/06/2026 19:49:37] - Operario 1 - Producto 2002 - Éxito
+[17/06/2026 23:13:37] - Operario 1 - Pokemon 1 - Éxito
+[17/06/2026 23:13:41] - Operario 1 - Pokemon 4 - Éxito
+[17/06/2026 23:14:41] - Operario 1 - Pokemon 1 - Éxito
